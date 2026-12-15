@@ -1,0 +1,26 @@
+{
+    "name": "cybersealin/zia-list-lint",
+    "description": "Small PHP library to validate, normalize and de-duplicate URL/domain lists before importing them into Zscaler Internet Access (ZIA) custom URL categories or allow/deny lists.",
+    "type": "library",
+    "keywords": ["zscaler", "zia", "url-list", "linter", "domain-list", "security"],
+    "homepage": "https://www.thecyberseal.com/services/zscaler",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "CyberSeal Infosec Solutions",
+            "homepage": "https://www.thecyberseal.com/services/zscaler"
+        }
+    ],
+    "support": {
+        "source": "https://github.com/cybersealin/zia-list-lint-php",
+        "issues": "https://github.com/cybersealin/zia-list-lint-php/issues"
+    },
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "CyberSeal\\ZiaListLint\\": "src/"
+        }
+    }
+}
